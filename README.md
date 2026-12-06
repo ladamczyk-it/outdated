@@ -4,7 +4,7 @@ A dependency health check for npm projects: outdated, deprecated and stale packa
 
 It extends `npm outdated`: the same table, plus last publish date, deprecation, staleness, releases your Node can't run and repository links. It uses the npm CLI under the hood. It is also the dependency check inside [qoq](https://qoq.adamczyk.ovh/).
 
-Docs: [outdated.adamczyk.ovh](https://outdated.adamczyk.ovh/)
+Docs: [outdated.adamczyk.ovh](https://outdated.adamczyk.ovh/) · Author: [Łukasz Adamczyk](https://adamczyk.ovh/)
 
 ## Usage
 
