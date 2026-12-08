@@ -6,10 +6,10 @@ import { HomePage } from '@internal/docusaurus-theme/HomePage';
 
 import { OutdatedAnimation } from '../components/OutdatedAnimation';
 
-const TITLE = 'Outdated: npm dependency health check CLI and JS API';
+const TITLE = 'npm outdated Alternative: CLI, JSON & JS API — Outdated';
 
 const DESCRIPTION =
-  'Find outdated, deprecated and stale npm dependencies. A CLI, a JavaScript API and versioned JSON that CI and AI agents can fail on.';
+  'Beyond npm outdated: detect deprecated, stale and Node-blocked npm dependencies via CLI, JS API, or versioned JSON for CI and AI agents.';
 
 const FEATURES = [
   {
