@@ -1,10 +1,19 @@
 # @ladamczyk/outdated
 
+![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/ladamczyk-it/outdated/main.yml?logo=github&style=for-the-badge)
+![Docusaurus Build Status](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fwp.hapi.ovh%2Fapi%2Fbadges%2Fladamczyk-it%2Foutdated%2Fcc.xml&query=%2FProjects%2FProject%2F%40lastBuildStatus&style=for-the-badge&logo=docusaurus&label=Docs)
+![NPM Downloads](https://img.shields.io/npm/dm/%40ladamczyk%2Foutdated?logo=npm&style=for-the-badge)
+
+![NPM Version](https://img.shields.io/npm/v/%40ladamczyk%2Foutdated?label=NPM%20version)
+![NPM Unpacked Size](https://img.shields.io/npm/unpacked-size/%40ladamczyk%2Foutdated?label=Size)
+![NPM License](https://img.shields.io/npm/l/%40ladamczyk%2Foutdated?label=License&color=blue)
+
+[![Homepage](https://img.shields.io/github/package-json/homepage/ladamczyk-it/outdated?label=Homepage&color=orange&style=plastic)](https://outdated.adamczyk.ovh/)
+[![Author](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fladamczyk-it%2Foutdated%2Frefs%2Fheads%2Fmain%2Fpackage.json&query=%24.author.name&label=Author&color=orange&style=plastic)](https://adamczyk.ovh/)
+
 A dependency health check for npm projects: outdated, deprecated and stale packages, as a CLI, a JavaScript API and versioned JSON for CI and AI agents.
 
 It extends `npm outdated`: the same table, plus last publish date, deprecation, staleness, releases your Node can't run and repository links. It uses the npm CLI under the hood. It is also the dependency check inside [qoq](https://qoq.adamczyk.ovh/).
-
-Docs: [outdated.adamczyk.ovh](https://outdated.adamczyk.ovh/) · Author: [Łukasz Adamczyk](https://adamczyk.ovh/)
 
 ## Usage
 
