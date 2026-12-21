@@ -1,5 +1,5 @@
 import { EExitCode } from '@ladamczyk/qoq-utils';
-import cac from 'cac';
+import { cac } from 'cac';
 
 import pkg from '../package.json' with { type: 'json' };
 

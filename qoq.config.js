@@ -1,14 +1,14 @@
-import { getNoRestrictedImportsPaths } from '@ladamczyk/qoq-eslint-v9-js';
+import { getNoRestrictedImportsPaths } from '@ladamczyk/qoq-oxlint-js';
 
 import { websiteEslint } from './qoq.website.js';
 
 const rules = {
-  'no-restricted-imports': [1, { paths: getNoRestrictedImportsPaths() }],
+  'eslint/no-restricted-imports': ['warn', { paths: getNoRestrictedImportsPaths() }],
 };
 
 export default {
   stats: true,
-  prettier: { sources: ['.'] },
+  format: { sources: ['.'] },
   knip: {
     workspaces: {
       '.': {
@@ -21,11 +21,30 @@ export default {
     ignore: [
       '**/rolldown.config.js',
       '**/vitest.config.js',
-      'eslint.config.js',
+      'oxfmt.config.ts',
+      'oxlint.config.ts',
       'qoq.config.js',
       'qoq.website.js',
     ],
     ignoreDependencies: ['rolldown', 'dotenv', '@commitlint/cli'],
   },
-  eslint: [{ template: 'qoq-eslint-v9-ts', files: ['src/**/*.ts'], rules }, ...websiteEslint],
+  lint: {
+    engine: 'oxlint',
+    configs: [
+      {
+        template: 'qoq-oxlint-js',
+        files: ['src/**/*.ts', 'website/src/**/*.{ts,tsx}', 'website/docusaurus.config.ts'],
+        rules,
+      },
+      {
+        template: 'qoq-oxlint-ts',
+        files: ['src/**/*.ts', 'website/src/**/*.{ts,tsx}', 'website/docusaurus.config.ts'],
+        rules,
+      },
+      ...websiteEslint,
+    ],
+  },
+  justifyDisable: {
+    severity: 'error',
+  },
 };

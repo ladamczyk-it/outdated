@@ -4,7 +4,7 @@ import path from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
 
 import { EExitCode } from '@ladamczyk/qoq-utils';
-import cac from 'cac';
+import { cac } from 'cac';
 import { afterEach, describe, expect, it } from 'vitest';
 
 import pkg from '../package.json' with { type: 'json' };

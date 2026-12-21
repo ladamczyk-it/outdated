@@ -376,6 +376,7 @@ describe('format colours and links', () => {
     const render = (color: boolean) => formatTable(makeResult(packages), { all: true, now, color });
     const plain = render(false);
     const coloured = render(true);
+    // @todo Strips ANSI escape sequences and OSC-8 links when asserting plain text output.
     // eslint-disable-next-line no-control-regex
     const stripped = coloured.replace(/\u001b\[\d+m|\u001b\]8;;[^\u001b]*\u001b\\/g, '');
 
