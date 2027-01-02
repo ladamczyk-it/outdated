@@ -1,10 +1,11 @@
 ---
 sidebar_label: 'Introduction'
 sidebar_position: 1
-title: 'npm dependency health check'
-description: 'Find outdated, deprecated and stale npm dependencies: the npm outdated table plus last publish, JSON for CI and AI agents, and a JS API.'
+title: 'npm Dependency Checker: Outdated & Deprecated'
+description: 'npm dependency checker for outdated, deprecated, stale and Node-blocked packages with CI exit codes, JSON and a JS API. Checks versions, not unused deps.'
 keywords:
   [
+    npm dependency checker,
     npm outdated,
     deprecated npm packages,
     stale dependencies,
@@ -84,7 +85,7 @@ See [Command line](./cli.md) for every option, [AI agents and CI](./ai-agents-an
 
 ## Limits
 
-Only npm is supported: pnpm and yarn workspace files are not read. Windows behaviour is untested.
+Only npm is supported: pnpm and yarn workspace files are not read. Windows behaviour is untested. It checks dependency versions rather than unused packages (see [comparison with depcheck, npm-check-updates and Renovate](./comparison.md)).
 
 ## Changelog
 
